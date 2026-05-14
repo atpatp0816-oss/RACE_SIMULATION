@@ -32,26 +32,55 @@
 
 
 
-count=0
-while count<3:
-    print(count)
-    count+=1
+# count=0
+# while count<3:
+#     print(count)
+#     count+=1
 
 
-# break/continue
+# # break/continue
 
-for i in range(10):
-    if i == 5:
-        break #즉시 탈출
-    if i%2==0:
-        continue #다음 반복으로
-    print(i)
+# for i in range(10):
+#     if i == 5:
+#         break #즉시 탈출
+#     if i%2==0:
+#         continue #다음 반복으로
+#     print(i)
 
-#zip-두 리스트 동시 순회 
-names = ['짱구','철수','유리']
-scores= [90,85,92]
-for a,b in zip (names,scores):
-    print(f'{a}:{b}점')
+# #zip-두 리스트 동시 순회 
+# names = ['짱구','철수','유리']
+# scores= [90,85,92]
+# for a,b in zip (names,scores):
+#     print(f'{a}:{b}점')
 
 
+score=int(input('점수 입력'))
+
+if score >= 90:
+    print('A')
+elif score >= 80:
+    print('B')
+else:
+    print('C')
+    
+
+#삼항 연산자 위에 있는 것과 표현이 다른 것일 뿐
+
+# grade="합격" if score >= 60 else '불합격'
+# print(grade)
+
+score=int(input('점수 입력')) 
+score = 'A' if score >= 90 else ('B' if score >= 80 else 'C')
+print(score)
+
+
+
+
+score=int(input("점수 입력"))
+if score>=90:
+    print('A')
+elif score>=80:
+    print ('B')
+else:
+    print('C')
 
