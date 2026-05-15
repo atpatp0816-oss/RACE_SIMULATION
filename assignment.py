@@ -54,33 +54,95 @@
 #     print(f'{a}:{b}점')
 
 
-score=int(input('점수 입력'))
+# score=int(input('점수 입력'))
 
-if score >= 90:
-    print('A')
-elif score >= 80:
-    print('B')
-else:
-    print('C')
+# if score >= 90:
+#     print('A')
+# elif score >= 80:
+#     print('B')
+# else:
+#     print('C')
     
 
-#삼항 연산자 위에 있는 것과 표현이 다른 것일 뿐
+# #삼항 연산자 위에 있는 것과 표현이 다른 것일 뿐
 
-# grade="합격" if score >= 60 else '불합격'
-# print(grade)
+# # grade="합격" if score >= 60 else '불합격'
+# # print(grade)
 
-score=int(input('점수 입력')) 
-score = 'A' if score >= 90 else ('B' if score >= 80 else 'C')
-print(score)
-
-
+# score=int(input('점수 입력')) 
+# score = 'A' if score >= 90 else ('B' if score >= 80 else 'C')
+# print(score)
 
 
-score=int(input("점수 입력"))
-if score>=90:
-    print('A')
-elif score>=80:
-    print ('B')
-else:
-    print('C')
+
+
+# score=int(input("점수 입력"))
+# if score>=90:
+#     print('A')
+# elif score>=80:
+#     print ('B')
+# else:
+#     print('C')
+
+
+
+
+# age=20 #선언 붙필요
+# name='짱구'
+# pi=3.14 
+# is_ok=True
+# print(is_ok)
+# print(name)
+# print(age)
+students = ['찡구','철수', '유리', '맹구', '훈이']
+# print(students[0])
+# print(students[-1]) #훈이
+print(students[1:3])
+# print(students[2:3])
+
+print(students[::2]) #간격 2
+students.append('이돈집')
+print(students)
+students.insert(0,'행돈')
+print(students)
+print(len(students)) #len은 행의 길이
+sorted(students)
+
+
+print(sorted(students)) 
+
+students.pop()
+# print(students)
+# students.remove('찡구')
+print(students)
+
+
+
+
+# numbers=[5,7,3,4,5]
+# print(sorted(numbers)) #sorted 숫자 오름차순으로 배열
+# print(len(numbers))
+# numbers.append('짱구') #리스트 이름. append('')
+# print(numbers)
+
+# student = {'name': '짱구', 'score':85,'grade':'B','passed':True}
+# print(student['score'])
+# print(student.get('grade'))
+
+# student['team']='DAQ'
+# print(student)
+# student.update({'year':2026})
+# print(student)
+# print(student.keys())
+# print(student.values())
+
+# student.update({'rank':'-'})
+# student['reww']=87
+# print(student)
+
+
+# #순회
+# for k,v in student.items():
+#     print(f'{k}:,{v}')
+
 
