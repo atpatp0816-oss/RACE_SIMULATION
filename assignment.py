@@ -148,82 +148,74 @@
 
 
 
-k=0
-a=[]
-for i in range (4):
-    a.append([])
-    for j in range(3):
-        a[i].append(k+1)
-        k+=1    
-print(a)
+# k=0
+# a=[]
+# for i in range (4):
+#     a.append([])
+#     for j in range(3):
+#         a[i].append(k+1)
+#         k+=1    
+# print(a)
 
 
-b=[]
-for i in range (3):
-    b.append(i+1)
-print(b)
-
-
-
-
-c=[]
-for i in range (len(a)):
-    total=0
-    for j in range (len(a[i])):
-       total+=(a[i][j]*b[j])
-    c.append(total)
-print(c)
+# b=[]
+# for i in range (3):
+#     b.append(i+1)
+# print(b)
 
 
 
 
+# c=[]
+# for i in range (len(a)):
+#     total=0
+#     for j in range (len(a[i])):
+#        total+=(a[i][j]*b[j])
+#     c.append(total)
+# print(c)
 
-def calc(a):
-    b=[]
-    for i in range (len(a[0])):
-        b.append(i+1)
+
+
+
+
+# def calc(a):
+#     b=[]
+#     for i in range (len(a[0])):
+#         b.append(i+1)
     
-    c=[]
-    for i in range (len(a)):
-        total=0
-        for j in range (len(a[i])):
-            total+=(a[i][j]*b[j])
-        c.append(total)
-    print(c)
-    
-
-
-a=[[1,2,3],[4,5,6],[7,8,9],[10,11,12]]
-calc(a)
-
-
-
-def mul(a,b):
-    c=a*b
+#     c=[]
+#     for i in range (len(a)):
+#         total=0
+#         for j in range (len(a[i])):
+#             total+=(a[i][j]*b[j])
+#         c.append(total)
+#     print(c)
     
 
-    return c
+
+# a=[[1,2,3],[4,5,6],[7,8,9],[10,11,12]]
+# calc(a)
+
+
+
+# def mul(a,b):
+#     c=a*b
+    
+
+#     return c
           
 
-A=int(input('값을 입력하시오'))
-B=int(input('값을 입력하시오'))
-C=int(input('값을 입력하시오'))
-D=int(input('값을 입력하시오'))
+# A=int(input('값을 입력하시오'))
+# B=int(input('값을 입력하시오'))
+# C=int(input('값을 입력하시오'))
+# D=int(input('값을 입력하시오'))
 
-print(mul(mul(mul(A,B),C),D))
-
-
+# print(mul(mul(mul(A,B),C),D))
 
 
-
-
-def area(node):
-    area=0
-    for i in range(len(node)-1):
-        area+=(node[i+1][0]-node[i][0])*(node[i+1][1]+node[i][1])/2
-
-    return area
 
 
 node=[[0,4],[1,7],[4.5,3.2],[7.8,5],[10,3]]
-print(area(node))
+
+def area():
+    nodezzz
